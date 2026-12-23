@@ -163,7 +163,7 @@ This was not “just setup”. It included:
 
 👉 Refer to:  
 **Docker Installation Guide**  
-[Open Docker Installation Guide](../../02-docker-installation/README.md)
+[Open Docker Installation Guide](../00-installation-and-setup-guide/02-docker-installation/README.md)
 
 ## 1.2 Run n8n Container (Persistent / Recommended)
 

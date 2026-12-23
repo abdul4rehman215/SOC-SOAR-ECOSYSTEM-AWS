@@ -129,7 +129,7 @@ Before installing MISP, ensure baseline EC2 configuration is completed:
 
 Refer to:
 
-👉 **[Baseline EC2 Machine Setup Guide (Timezone / NTP / Hostname)](../../01-aws-ec2-infrastructure-setup/README.md)**
+👉 **[Baseline EC2 Machine Setup Guide (Timezone / NTP / Hostname)](../01-aws-ec2-infrastructure-setup/README.md)**
 
 This ensures:
 - Correct timezone

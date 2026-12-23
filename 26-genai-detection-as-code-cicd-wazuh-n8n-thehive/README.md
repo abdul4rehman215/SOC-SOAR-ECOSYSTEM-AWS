@@ -35,18 +35,18 @@ The result is not a single automation demo. It is a connected security engineeri
 
 ## 📑 Table of contents
 
-- [What this capstone proves](#what-this-capstone-proves)
-- [Architecture](#architecture)
-- [How the flows work together](#how-the-flows-work-together)
-- [Repository layout](#repository-layout)
-- [Included artifacts](#included-artifacts)
-- [Zero-to-hero setup guide](#zero-to-hero-setup-guide)
+- [What this capstone proves](#-what-this-capstone-proves)
+- [Architecture](#-architecture)
+- [How the flows work together](#-how-the-flows-work-together)
+- [Repository layout](#-repository-layout)
+- [Included artifacts](#%EF%B8%8F-included-artifacts)
+- [Zero-to-hero setup guide](#-zero-to-hero-setup-guide)
 - [Main workflow summaries](#main-workflow-summaries)
-- [Data model and audit strategy](#data-model-and-audit-strategy)
-- [Security and secret-handling note](#security-and-secret-handling-note)
-- [Validation evidence summary](#validation-evidence-summary)
-- [Interview talking points](#interview-talking-points)
-- [Future improvements](#future-improvements)
+- [Data model and audit strategy](#%EF%B8%8F-data-model-and-audit-strategy)
+- [Security and secret-handling note](#%EF%B8%8F-security-and-secret-handling-note)
+- [Validation evidence summary](#%EF%B8%8F-validation-evidence-summary)
+- [Interview talking points](#-interview-talking-points)
+- [Future improvements](#-future-improvements)
 
 ---
 

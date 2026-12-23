@@ -148,9 +148,9 @@ In Dashboard:
 
 # 📘 Official Documentation References
 
-[Wazuh Agent Installation Guide](documentation.wazuh.com/current/installation-guide/wazuh-agent/index.html)
+[Wazuh Agent Installation Guide](https://documentation.wazuh.com/current/installation-guide/wazuh-agent/index.html)
 
-[Linux Agent Package Installation](documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-linux.html)
+[Linux Agent Package Installation](https://documentation.wazuh.com/current/installation-guide/wazuh-agent/wazuh-agent-package-linux.html)
 
 ---
 

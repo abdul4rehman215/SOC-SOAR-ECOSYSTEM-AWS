@@ -671,7 +671,7 @@ This project helped me move from **detecting attacks** to **understanding networ
 
 For the full step-by-step PDF with screenshots and validation, see:
 
-📄 **[Zeek + Wazuh NSM PDF Guide](docs/zeek-wazuh-nsm.pdf)**
+📄 **[Zeek + Wazuh NSM PDF Guide](docs/Zeek%20Wazuh%20Network%20Security%20Monitoring%20Project.pdf)**
 
 ---
 

@@ -119,7 +119,7 @@ Before integration:
 ### 1️⃣ TheHive Installed
 
 👉 Refer to  
-[Open TheHive Installation Guide](../09-thehive-installation/README.md)
+[Open TheHive Installation Guide](../04-thehive-installation/README.md)
 
 ---
 

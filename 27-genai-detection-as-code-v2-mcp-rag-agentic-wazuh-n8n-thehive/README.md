@@ -36,8 +36,8 @@ Framework-wise, this project is best described as **OWASP GenAI / OWASP LLM-alig
 ## 📑 Table of contents
 
 - [What this project proves](#-what-this-project-proves)
-- [Architecture](#-architecture)
-- [Workflow map](#-workflow-map)
+- [Architecture](#%EF%B8%8F-architecture)
+- [Workflow map](#%EF%B8%8F-workflow-map)
 - [Core technologies used](#-core-technologies-used)
 - [OWASP and MITRE ATLAS alignment](#-owasp-and-mitre-atlas-alignment)
 - [SOC value and expected impact](#-soc-value-and-expected-impact)
@@ -47,11 +47,11 @@ Framework-wise, this project is best described as **OWASP GenAI / OWASP LLM-alig
 - [Main workflow summaries](#-main-workflow-summaries)
 - [Data model](#-data-model)
 - [Validation evidence](#-validation-evidence)
-- [Prototype boundaries and honest limitations](#-prototype-boundaries-and-honest-limitations)
+- [Prototype boundaries and honest limitations](#%EF%B8%8F-prototype-boundaries-and-honest-limitations)
 - [Production-hardening roadmap](#-production-hardening-roadmap)
 - [Future improvements](#-future-improvements)
 - [Interview talking points](#-interview-talking-points)
-- [Security notes](#-security-notes)
+- [Security notes](#%EF%B8%8F-security-notes)
 
 ---
 

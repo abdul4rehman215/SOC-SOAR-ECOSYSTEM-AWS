@@ -74,7 +74,7 @@ Before installing TheHive, ensure the EC2 baseline configuration is correct.
 
 👉 Refer to:  
 **Baseline Machine Setup (Timezone / NTP / Hostname)**  
-[Open EC2 Baseline Setup Guide](../../01-ec2-setup/README.md)
+[Open EC2 Baseline Setup Guide](../01-aws-ec2-infrastructure-setup/README.md)
 
 This ensures:
 - Correct timezone
@@ -90,7 +90,7 @@ TheHive requires Docker Engine + Docker Compose plugin.
 
 👉 Refer to:  
 **Docker Installation Guide**  
-[Open Docker Installation Guide](../../02-docker-installation/README.md)
+[Open Docker Installation Guide](../02-docker-installation/README.md)
 
 ---
 

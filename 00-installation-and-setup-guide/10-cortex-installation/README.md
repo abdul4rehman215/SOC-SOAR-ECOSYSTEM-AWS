@@ -128,7 +128,7 @@ Before installing Cortex, ensure baseline configuration is completed.
 Cortex relies on proper time synchronization and hostname resolution.
 
 👉 **Baseline Machine Setup Guide (Time / NTP / Hostname)**  
-[Open EC2 Baseline Configuration Guide](../../01-ec2-setup/README.md)
+[Open EC2 Baseline Configuration Guide](../01-aws-ec2-infrastructure-setup/README.md)
 
 This ensures:
 
@@ -149,7 +149,7 @@ It requires:
 - Docker Compose Plugin  
 
 👉 **Docker Installation Guide**  
-[Open Docker Installation Guide](../../02-docker-installation/README.md)
+[Open Docker Installation Guide](../02-docker-installation/README.md)
 
 ---
 
