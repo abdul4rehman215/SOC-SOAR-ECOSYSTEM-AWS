@@ -1,7 +1,7 @@
 # 🛡️ SOC and SOAR Ecosystem on AWS
 
 <p align="center">
-  <img src="./resources/soc-soar-all-in-one-logo-line-updated-aws.png" alt="Logos of the tools used: Wazuh, TheHive, Cortex, MISP and AWS" width="950">
+  <img src="./resources/soc-soar-tools-row.png" alt="Logos of the tools used: Wazuh, TheHive, Cortex, MISP and AWS" width="950">
 </p>
 
 This is my security operations lab on AWS, documented across 30+ projects. Wazuh collects the logs and raises the alerts, TheHive holds the cases, Cortex enriches the evidence and MISP keeps the threat intelligence. Everything after that is me attacking it, watching it, tuning it and automating the slow parts.
