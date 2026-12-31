@@ -4,7 +4,7 @@
   <img src="./resources/soc-soar-tools-row.png" alt="Logos of the tools used: Wazuh, TheHive, Cortex, MISP and AWS" width="950">
 </p>
 
-This is my security operations lab on AWS, documented across 30+ projects. Wazuh collects the logs and raises the alerts, TheHive holds the cases, Cortex enriches the evidence and MISP keeps the threat intelligence. Everything after that is me attacking it, watching it, tuning it and automating the slow parts.
+This is my security operations lab on AWS, documented across 28 projects. Wazuh collects the logs and raises the alerts, TheHive holds the cases, Cortex enriches the evidence and MISP keeps the threat intelligence. Everything after that is me attacking it, watching it, tuning it and automating the slow parts.
 
 🏠 **[Walk through it in 3D](https://abdul4rehman215.tech/soc-ecosystem/)**: the whole lab as a house. Let an alert in and follow it from room to room.
 
